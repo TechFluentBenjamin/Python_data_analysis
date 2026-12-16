@@ -9,7 +9,7 @@ This script's purpose is to identify if there is a connection between the salary
 
 ## TO USE
 
-To use this code, clone the repository to your computer using Git, and run the `main.py` script using Python3 which calls up other scripts in the `scr` folder. `batting.csv`, `people.csv` and `salary.csv` will be downloaded from a third-party Git to the data/raw folder, and the `batting_clean.csv`, `people_clean.csv`, and `salary_adjusted.csv` will be generated in the data/processed folder. The script will then generate four charts, `chart1.png`, `chart2.png`, `chart3.png`, and `chart4.png` in the output folder. A document, `final_report.pdf`, is found in the root directory written by Tristen Garcia and Benjamin Hays providing a narrative on what was discovered.
+To use this code, clone the repository to your computer using Git, and run the `main.py` script using Python3 which calls up other scripts in the `scr` folder. `batting.csv`, `people.csv` and `salary.csv` will be downloaded from a third-party Git to the data/raw folder, and the `batting_clean.csv`, `people_clean.csv`, and `salary_adjusted.csv` will be generated in the data/processed folder. The script will then generate four charts, `chart1.png`, `chart2.png`, `chart3.png`, and `chart4.png` in the output folder.
 
 This script assumes the following packages are installed:
 pandas
