@@ -1,0 +1,34 @@
+# Allow directories and specific project files
+!*/
+!*.py
+!*.md
+!*.csv
+!*.png
+!.gitignore~$*
+!*.docx 
+!*.pdf
+!*.zip
+!*.scriv
+
+
+#Added .DS_Store
+.DS_Store
+
+#folders to not upload
+__pycache__/
+temp-to-delete-before-submittal/
+
+#File not to upload
+main_old.py
+
+#Ignore every file inside these folders
+Milestone 3 Draft Files/Programming Drafts/data/processed/*
+Milestone 3 Draft Files/Programming Drafts/data/raw/*
+
+# BUT, do not ignore the .gitkeep file itself
+!Milestone 3 Draft Files/Programming Drafts/data/processed/.gitkeep
+!Milestone 3 Draft Files/Programming Drafts/data/raw/.gitkeep
+
+
+# OR the inflation data!
+!Milestone 3 Draft Files/Programming Drafts/data/processed/inflation_rate.csv
